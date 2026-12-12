@@ -1,8 +1,64 @@
 {
   "schemaVersion": 1,
   "repository": "JDScript/meshway",
-  "updatedAt": "2026-12-10T23:31:41.696243+00:00",
+  "updatedAt": "2026-12-12T01:38:12.558244+00:00",
   "runs": [
+    {
+      "id": 48913513229,
+      "attempt": 1,
+      "workflow": "Validate",
+      "event": "schedule",
+      "branch": "main",
+      "commit": "3209dc95da439ff016a2f0d058ca4dc683e06ccc",
+      "message": "tooling: soak recover leaves a manual marker to its owner for an hour; the owner's end replaces an early interrupted close (alpha.24/25 upgrades showed interrupted)",
+      "createdAt": "2026-12-12T01:32:43Z",
+      "updatedAt": "2026-12-12T01:35:24Z",
+      "status": "queued",
+      "conclusion": null,
+      "url": "https://github.com/JDScript/meshway/actions/runs/48913513229",
+      "jobs": [
+        {
+          "id": 150435590180,
+          "name": "matrix",
+          "runner": null,
+          "status": "queued",
+          "conclusion": null,
+          "startedAt": "2026-12-12T01:35:24Z",
+          "completedAt": null,
+          "seconds": null,
+          "url": "https://github.com/JDScript/meshway/actions/runs/48913513229/job/150435590180"
+        }
+      ],
+      "artifacts": []
+    },
+    {
+      "id": 48691373254,
+      "attempt": 1,
+      "workflow": "Validate",
+      "event": "schedule",
+      "branch": "main",
+      "commit": "3209dc95da439ff016a2f0d058ca4dc683e06ccc",
+      "message": "tooling: soak recover leaves a manual marker to its owner for an hour; the owner's end replaces an early interrupted close (alpha.24/25 upgrades showed interrupted)",
+      "createdAt": "2026-12-11T01:35:22Z",
+      "updatedAt": "2026-12-12T01:35:24Z",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "url": "https://github.com/JDScript/meshway/actions/runs/48691373254",
+      "jobs": [
+        {
+          "id": 149667335612,
+          "name": "matrix",
+          "runner": null,
+          "status": "completed",
+          "conclusion": "cancelled",
+          "startedAt": "2026-12-11T01:35:23Z",
+          "completedAt": "2026-12-12T01:35:23Z",
+          "seconds": 86400.0,
+          "url": "https://github.com/JDScript/meshway/actions/runs/48691373254/job/149667335612"
+        }
+      ],
+      "artifacts": []
+    },
     {
       "id": 48430825665,
       "attempt": 1,
