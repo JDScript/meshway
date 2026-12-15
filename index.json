@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "JDScript/meshway",
-  "updatedAt": "2026-12-14T01:38:16.295451+00:00",
+  "updatedAt": "2026-12-15T01:38:26.084537+00:00",
   "runs": [
     {
       "id": 49181110906,
@@ -12,20 +12,20 @@
       "commit": "3209dc95da439ff016a2f0d058ca4dc683e06ccc",
       "message": "tooling: soak recover leaves a manual marker to its owner for an hour; the owner's end replaces an early interrupted close (alpha.24/25 upgrades showed interrupted)",
       "createdAt": "2026-12-13T23:50:04Z",
-      "updatedAt": "2026-12-14T01:35:26Z",
-      "status": "queued",
-      "conclusion": null,
+      "updatedAt": "2026-12-15T01:35:34Z",
+      "status": "completed",
+      "conclusion": "cancelled",
       "url": "https://github.com/JDScript/meshway/actions/runs/49181110906",
       "jobs": [
         {
           "id": 151331401582,
           "name": "matrix",
           "runner": null,
-          "status": "queued",
-          "conclusion": null,
+          "status": "completed",
+          "conclusion": "cancelled",
           "startedAt": "2026-12-14T01:35:26Z",
-          "completedAt": null,
-          "seconds": null,
+          "completedAt": "2026-12-15T01:35:26Z",
+          "seconds": 86400.0,
           "url": "https://github.com/JDScript/meshway/actions/runs/49181110906/job/151331401582"
         }
       ],
