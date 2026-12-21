@@ -1,8 +1,36 @@
 {
   "schemaVersion": 1,
   "repository": "JDScript/meshway",
-  "updatedAt": "2026-12-20T05:16:41.510067+00:00",
+  "updatedAt": "2026-12-21T05:16:33.113853+00:00",
   "runs": [
+    {
+      "id": 50638165379,
+      "attempt": 1,
+      "workflow": "Validate",
+      "event": "schedule",
+      "branch": "main",
+      "commit": "3209dc95da439ff016a2f0d058ca4dc683e06ccc",
+      "message": "tooling: soak recover leaves a manual marker to its owner for an hour; the owner's end replaces an early interrupted close (alpha.24/25 upgrades showed interrupted)",
+      "createdAt": "2026-12-20T14:34:37Z",
+      "updatedAt": "2026-12-20T14:34:38Z",
+      "status": "pending",
+      "conclusion": null,
+      "url": "https://github.com/JDScript/meshway/actions/runs/50638165379",
+      "jobs": [
+        {
+          "id": 156552912675,
+          "name": "matrix",
+          "runner": null,
+          "status": "queued",
+          "conclusion": null,
+          "startedAt": "2026-12-21T05:13:54Z",
+          "completedAt": null,
+          "seconds": null,
+          "url": "https://github.com/JDScript/meshway/actions/runs/50638165379/job/156552912675"
+        }
+      ],
+      "artifacts": []
+    },
     {
       "id": 50497528047,
       "attempt": 1,
@@ -12,20 +40,20 @@
       "commit": "3209dc95da439ff016a2f0d058ca4dc683e06ccc",
       "message": "tooling: soak recover leaves a manual marker to its owner for an hour; the owner's end replaces an early interrupted close (alpha.24/25 upgrades showed interrupted)",
       "createdAt": "2026-12-19T14:14:02Z",
-      "updatedAt": "2026-12-19T14:14:03Z",
-      "status": "pending",
-      "conclusion": null,
+      "updatedAt": "2026-12-21T05:13:54Z",
+      "status": "completed",
+      "conclusion": "cancelled",
       "url": "https://github.com/JDScript/meshway/actions/runs/50497528047",
       "jobs": [
         {
           "id": 156085670739,
           "name": "matrix",
           "runner": null,
-          "status": "queued",
-          "conclusion": null,
+          "status": "completed",
+          "conclusion": "cancelled",
           "startedAt": "2026-12-20T05:13:53Z",
-          "completedAt": null,
-          "seconds": null,
+          "completedAt": "2026-12-21T05:13:54Z",
+          "seconds": 86401.0,
           "url": "https://github.com/JDScript/meshway/actions/runs/50497528047/job/156085670739"
         }
       ],
